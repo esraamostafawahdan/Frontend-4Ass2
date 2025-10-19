@@ -1,0 +1,35 @@
+
+.container,body,input{
+    background-color: #24353f;
+}
+.container ,.home .heading{
+    box-shadow: 0px 0px 20px 20px #18242b !important;
+    filter: drop-shadow() !important;
+}
+.heading h1,.btn{
+    color: #17a2b8;
+}
+.heading h1{
+    font-weight: 500 !important;
+
+}
+.home h1{
+    color: #17a2b8;
+}
+.home .heading{
+    padding:10px 200px !important;
+}
+
+p , input ,a{
+    color: white;
+}
+input:focus{
+   border: 1px solid blue !important;
+}
+body{
+    font-family: "Titillium Web", sans-serif;
+    font-weight: 400 !important;
+}
+a:hover{
+    text-decoration: underline !important;
+}
